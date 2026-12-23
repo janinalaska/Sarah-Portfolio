@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Makes the page scale correctly on phones. "viewport-fit=cover" lets it use the full screen on phones with a notch. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The title shown in the browser tab. Change it to your name. -->
+<title>Sarah Tanner</title>
+<!-- Loads all the styling (colors, layout, spacing) from style.css -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION BAR: your name on top, the menu below it. It stays at the top while scrolling. -->
+<header class="site-header">
+  <span>Sarah Tanner</span>
+  <nav class="nav">
+    <!-- The part after # decides which page is shown (see "route" in script.js) -->
+    <a href="#illustrations">Illustrations</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<!-- PAGE 1: Illustrations. The grid is empty here, script.js fills it with your projects. -->
+<main id="view-illustrations">
+  <div class="grid" id="grid"></div>
+</main>
+
+<!-- PAGE 2: About. "hidden" means it is not shown until the menu link "About" is clicked. -->
+<main id="view-about" class="info" hidden>
+  <!-- Large introduction text -->
+  <p class="bio">Maybe you want to put something creative about yourself here. Show them a picture of you. Or just simply leaving the visitors some links to click on.</p>
+  <p class="bio"><a href="mailto:pingu@sarahtanner.ch">pingu@sarahtanner.ch</a></p>
+
+  <p class="bio"><a href="https://www.instagram.com/srhtnnr/">Instagram.</a></p>
+
+  <!-- Four columns of lists. On small screens they stack automatically. Replace the placeholder texts and links. -->
+  <div class="cols">
+    <!-- <section><h2>Contact</h2><ul><li>name@example.com</li><li>+00 000 000 000</li><li><a href="#about">Instagram</a></li><li><a href="#about">Shop</a></li></ul></section> -->
+    <!-- <section><h2>Selected clients</h2><ul><li>Client 1</li><li>Client 2</li><li>Client 3</li><li>Client 4</li><li>Client 5</li><li>Client 6</li></ul></section> -->
+    <!-- <section><h2>Events and exhibitions</h2><ul><li>Exhibition, City, 2024</li><li>Collective exhibition, City, 2024</li><li>Workshop, City, 2023</li></ul></section> -->
+    <!-- <section><h2>Publications</h2><ul><li><a href="#about">Magazine or article 1</a></li><li><a href="#about">Magazine or article 2</a></li><li><a href="#about">Magazine or article 3</a></li></ul></section> -->
+  </div>
+</main>
+
+<!-- Loads the JavaScript. It is placed at the end so the elements above already exist when it runs. -->
+<script src="script.js"></script>
+</body>
+</html>
